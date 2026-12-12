@@ -1,6 +1,6 @@
 # Disc-Tools
 
-Welcome to the wiki for **[Disc-Tools](https://disc-tools.de)** — Antonio's collection of fast, focused Discord utilities. Most tools work right in your browser with no install and no sign-up: look up users, servers, and invites, build embeds and webhooks, decode snowflakes, and generate timestamps, markdown, and colored text.
+Welcome to the wiki for **[Disc-Tools](https://disc-tools.de)** — Kebab's collection of fast, focused Discord utilities. Most tools work right in your browser with no install and no sign-up: look up users, servers, and invites, build embeds and webhooks, decode snowflakes, and generate timestamps, markdown, and colored text.
 
 - **Website:** https://disc-tools.de
 - **All tools:** https://disc-tools.de/tools/
