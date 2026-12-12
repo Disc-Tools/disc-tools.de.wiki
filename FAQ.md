@@ -36,4 +36,4 @@ Yes — reviews on [Trustpilot](https://www.trustpilot.com/review/disc-tools.de)
 
 ## Is Disc-Tools affiliated with Discord?
 
-No. Disc-Tools is an independent project by Antonio and is not affiliated with or endorsed by Discord Inc.
+No. Disc-Tools is an independent project by Kebab and is not affiliated with or endorsed by Discord Inc.
